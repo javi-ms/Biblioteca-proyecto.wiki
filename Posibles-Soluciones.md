@@ -1,7 +1,7 @@
 # POSIBLES SOLUCIONES
 
 El proyecto ha sido realizado con estas competencias para poner en práctica todo lo aprendido en el curso.
-Hemos utilizado [XAMPP]([https://www.apachefriends.org/es/download.html]), ya que este nos permite crear un servidor web funcional con todas sus características, el paquete viene con:
+Hemos utilizado [XAMPP](https://www.apachefriends.org/es/download.html), ya que este nos permite crear un servidor web funcional con todas sus características, el paquete viene con:
 * Apache 2.4.38
 * MariaDB 10.1.38.
 * PHP 7.3.3.
