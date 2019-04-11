@@ -16,13 +16,13 @@ Hemos utilizado [XAMPP](https://www.apachefriends.org/es/download.html), ya que 
 
 Para nuestro proyecto hemos utilizado **Apache, Mariadb, Php, Phpmyadmin, XAMPP Control Panel 3.2.2**.
 
-Para el control y guardado de nuestras versiones usaremos **Git-Hub**, ¿pero qué es **Git-Hub**?
+Para el control y guardado de nuestras versiones usaremos **[Git-Hub](https://github.com/)**, ¿pero qué es **Git-Hub**?
 
 _Es una forja (plataforma de desarrollo colaborativo) para alojar proyectos utilizando el sistema de control de versiones Git._
 
-Para la programación hemos utilizado el programa **Sublime3 **en su modo gratuito.
+Para la programación hemos utilizado el programa **[Sublime3](https://www.sublimetext.com/3)** en su modo gratuito.
 
-Para el CSS del proyecto usaremos **Bootstrap **y nuestro propio **CSS**.
+Para el **CSS** del proyecto usaremos **[Bootstrap](https://getbootstrap.com/)** y nuestro propio **CSS**.
 
-Para la creación de la **BBDD **(base de datos) hemos utilizado la aplicación antes mencionada, **phpMyAdmin 4.8.5**.
+Para la creación de la **BBDD**(base de datos) hemos utilizado la aplicación antes mencionada, **phpMyAdmin 4.8.5**.
 
