@@ -1,4 +1,4 @@
-El proyecto creado es en base a la web de bibliotecas de Andalucía(http://www.bibliotecasdeandalucia.es/web/biblioteca-de-Andalucía).
+El proyecto creado es en base a la web de bibliotecas de Andalucía (http://www.bibliotecasdeandalucia.es/web/biblioteca-de-Andalucía).
 
 El proyecto sera una biblioteca individual.
 
