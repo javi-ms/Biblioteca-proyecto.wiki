@@ -8,3 +8,5 @@ Cada usuario tendrá una función y secciones acordes a sus gustos, ¿que quiere
 
 Habrá dos perfiles con funciones especiales, que podrán añadir o modificar los libros que se encuentren en la web.
 Como sección adicional a un perfil para añadir mas adelante, este podrá aceptar o no los libros añadidos.
+
+En la pagina principal en vez de haber una sección de noticias se encontraran los adiciones mas recientes.
