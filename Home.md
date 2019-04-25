@@ -6,6 +6,8 @@ Indice:
 
 2. ## [Caractersticas](https://github.com/javi-ms/Biblioteca-proyecto/wiki/Posibles-Soluciones)
 
+3. ## [Perfiles de Usuarios](https://github.com/javi-ms/Biblioteca-proyecto/wiki/Perfiles-de-Usuarios)
+
 
 
 
