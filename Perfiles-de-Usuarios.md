@@ -22,9 +22,11 @@
 * Añadir
 * Modificar
 
-Los perfiles Admin y Colaborador podrán modificar los libros después de añadidos
+_Los perfiles Admin y Colaborador podrán modificar los libros después de añadidos_
 
-**Perfil Básico y todos los demás perfiles:**
+**Perfil Básico:**
 
-Podrán ver el listado de libros y añadirlos a su lista de pendientes y leídos
+* Listado libros
+
+añadirlos a su lista de pendientes y leídos
 
