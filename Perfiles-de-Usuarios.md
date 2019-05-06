@@ -24,7 +24,7 @@
 
 _Los perfiles Admin y Colaborador podrán modificar los libros después de añadidos_
 
-**Perfil Básico:**
+## Perfil Básico:
 
 * Listado libros
 
