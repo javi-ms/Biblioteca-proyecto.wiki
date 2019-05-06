@@ -1,6 +1,6 @@
 # PERFILES DE USUARIOS
 
-***Perfil Admin***
+## Perfil Admin
 
 **Usuarios**
 
@@ -8,7 +8,7 @@
 * Modificar 
 * Eliminar 
 
-**LIBROS**
+**Libros**
 
 * Añadir 
 * Listar 
