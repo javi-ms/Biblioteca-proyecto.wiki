@@ -1,13 +1,19 @@
 # PERFILES DE USUARIOS
 
-**Perfil Admin**
+***Perfil Admin***
 
-* Añadir libros
-* Modificar Libros
-* ampliación aceptar o rechazar libros
-* Listar Usuarios
-* Modificar Usuarios
-* Eliminar Usuarios
+**Usuarios**
+
+* Listar 
+* Modificar 
+* Eliminar 
+
+**LIBROS**
+
+* Añadir 
+* Listar 
+* Modificar
+* Eliminar
 
 **Perfil Colaborador:**
 * Añadir libros
