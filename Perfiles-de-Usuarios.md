@@ -18,9 +18,9 @@
 ## Perfil Colaborador:
 
 **Libros**
-
-* Añadir libros
-* Modificar Libros
+* Listar
+* Añadir
+* Modificar
 
 Los perfiles Admin y Colaborador podrán modificar los libros después de añadidos
 
