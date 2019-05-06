@@ -7,6 +7,7 @@
 * ampliación aceptar o rechazar libros
 * Listar Usuarios
 * Modificar Usuarios
+* Eliminar Usuarios
 
 **Perfil Colaborador:**
 * Añadir libros
