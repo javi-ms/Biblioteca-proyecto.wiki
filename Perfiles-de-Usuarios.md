@@ -38,7 +38,3 @@ Cualquier usuario logueado podrá listar libros y añadirlos a su lista de pendi
 * Listar todos
 * Añadir a pendientes
 * Añadir de pendientes a leídos
-
-
-añadirlos a su lista de pendientes y leídos
-
