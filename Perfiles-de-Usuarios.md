@@ -16,6 +16,9 @@
 * Eliminar
 
 ## Perfil Colaborador:
+
+**Libros**
+
 * Añadir libros
 * Modificar Libros
 
